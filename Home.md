@@ -1,0 +1,3 @@
+https://mp.weixin.qq.com/s?__biz=MzI2Nzg4NjA5OQ==&mid=2247504734&idx=2&sn=5071e5086f3fe3a3ced19bc44e839313&chksm=eafa9822dd8d1134346bc991deba707c609f5a1dcdd95eace87484dfc5a66c094fabe2b46a50&mpshare=1&scene=1&srcid=1019DhAi3XM3g2LmMOI5ylR1&sharer_sharetime=1634650721269&sharer_shareid=040ce859203a3ad6dcf8281210787564&version=3.1.18.6007&platform=win#rd
+
+沿着多目标跟踪（MOT）中tracking-by-detection的范式，我们提出了一种简单高效的数据关联方法BYTE，利用检测框和跟踪轨迹之间的相似性，在保留高分检测结果的同时，从低分检测结果中去除背景，挖掘出真正的物体（遮挡、模糊等困难样本），从而降低漏检并提高轨迹的连贯性。BYTE能轻松应用到9种state-of-the-art的MOT方法中，并取得1-10个点不等的IDF1指标的提升。基于BYTE我们提出了一个跟踪方法ByteTrack，首次以30 FPS的运行速度在MOT17上取得80.3 MOTA，77.3 IDF1和63.1 HOTA，目前位居MOTChallenge榜单第一。我们还在开源代码中加入了将BYTE应用到不同MOT方法中的教程以及ByteTrack的部署代码。
